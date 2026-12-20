@@ -37,7 +37,8 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.mediatek.hardware.apuware.hmp@1.0',
         'vendor.mediatek.hardware.apuware.utils@2.0',
         'libtflite_mtk',
-        'libneuron_graph_delegate.mtk'
+        'libneuron_graph_delegate.mtk',
+        'vendor.mediatek.hardware.videotelephony-V1-ndk'
     ): lib_fixup_vendor_suffix,
 }
 

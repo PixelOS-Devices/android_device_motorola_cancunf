@@ -59,8 +59,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     audio_policy.stub \
     libalsautils \
-    libopus.vendor \
-    audioclient-types-aidl-cpp.vendor
+    libopus.vendor
 
 PRODUCT_PACKAGES += \
     MtkInCallService
@@ -390,8 +389,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.support_hide_display_cutout=true
 
 PRODUCT_PACKAGES += \
-    NoCutoutOverlay \
-    AvoidAppsInCutoutOverlay
+    NoCutoutOverlay
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 33
